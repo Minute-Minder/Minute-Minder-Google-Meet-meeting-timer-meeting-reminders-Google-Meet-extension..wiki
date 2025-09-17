@@ -1,169 +1,119 @@
-## Keep Google Meet on time with a shared countdown timer for Google Meet, calm “5 minutes left” nudges, and a soft overtime cue. A respectful agenda timer and meeting reminder that lives right inside Meet — privacy-first and minimal-friction.
+# Finish 30-minute meetings in 30: why a shared Google Meet timer changes behavior
 
-# The problem Minute Minder solves
+If your “30-minute” syncs keep drifting to 45, it’s not a tooling problem-it’s a **behavior** problem. Nobody wants to be the time cop. Personal alarms get ignored. A separate **timer** tab gets buried. By the time someone says “out of time,” decisions are still unmade and the next call is already late.
 
-Most “30-minute” meetings drift to 45–60 because:
+This page is a practical guide to the problem Minute Minder solves and the benefits you’ll feel when a calm, shared **Google Meet timer** becomes part of the room.
 
- - no one wants to play time cop,
+---
 
- - the clock isn’t visible to everyone,
+## The pain behind overruns (and why hacks don’t stick)
 
- - generic timers sit in another tab/app,
+* **No shared awareness.** When time is private (on your phone, a tab, or a random **timer extension**), the group doesn’t pace together.
+* **Cognitive drag.** You’re juggling meet notes, faces, and a background **timer in Google** you can’t see.
+* **Awkward endings.** Without a humane **meeting reminder**-“**5 minutes left**”-the final minutes become rushed status updates instead of decisions.
+* **Trust tax.** People stop believing a 30-minute invite means 30 minutes; calendars slip, context switching rises, and deep work erodes.
 
- - loud alarms break the flow.
+You’ve probably searched *“timer google”*, *“countdown timer on google”*, *“chrome plugin timer”*, or *“does Google Meet have any time limit”* hoping for a silver bullet. None of those change **group** behavior because the time isn’t **shared** in the place where it matters: inside the meeting.
 
-The result: overruns, context switching, late starts for the next call, and fuzzy endings with no clear next steps.
+---
 
-# The solution (in plain English)
+## The behavior that *does* work
 
-Minute Minder adds shared time awareness inside Google Meet:
+Timekeeping sticks when it is:
 
- - A visible Google Meet timer everyone can see.
+1. **Shared, not personal** - a visible **countdown timer for Google Meet** the whole call can see.
+2. **Human, not harsh** - a calm **agenda timer** feel with simple cues like “**5 minutes left**,” nudging the room toward decisions.
+3. **There by default** - no tab-switching, no fiddling; just a lightweight **Chrome extension** the team accepts and keeps on.
 
- - Gentle milestone nudges (e.g., “10 minutes left” / “5 minutes left”).
+Minute Minder is designed around these truths so meetings finish **on time**-and end **well**.
 
- - A respectful overtime cue to wrap or schedule a follow-up.
+---
 
- - One-click agenda timer presets + custom duration.
+## Benefits you’ll notice immediately
 
-Built as a lightweight Chrome timer extension — open Meet, click, pick a preset, and the timer in Google Meet appears.
+### 1) Predictable endings (without being the time cop)
 
-# Benefits (why teams use it)
+With shared, gentle pacing, the group self-manages. Decisions land *before* the deadline, and next steps are clear. This is time **management** that feels respectful, which is why people keep it enabled.
 
-**Predictable endings**
+### 2) Fewer context switches, more focus
 
-Finish on time without awkwardness; protect the next meeting.
+Ending on time protects the next block on the calendar. Less spillover = fewer late starts and less mental overhead. Your team’s **productivity** gains are small per meeting but compound quickly.
 
+### 3) Cleaner conversations, better decisions
 
-**Fewer context switches**
+A humane **meeting reminder** at the right moment (“**5 minutes left**”) moves the room from discussion to decisions-owners, timelines, follow-ups-so the last minutes are crisp, not frantic.
 
-Shorter spillovers → more focused deep work.
+### 4) Works with how you already meet
 
+No new platform to learn. A light, readable **meeting timer** inside Google Meet keeps attention on people and content-not on figuring out a new tool.
 
-**Shared ownership**
+### 5) A healthier culture around time
 
-The countdown timer on Google Meet aligns everyone; no “time cop.”
+Consistently hitting time boxes builds trust: invites mean what they say, team rituals stabilize, and **remote work** across time zones becomes less chaotic.
 
+---
 
-**Clarity without clutter**
+## Why minimal, calm cues beat “feature-heavy” tools
 
-Minimal UI, readable at a glance; works in light/dark themes.
+Big meeting suites promise everything-agendas, notes, action items, **meeting analytics**-but often add **friction**. What changes behavior is not more features; it’s a tiny layer of **shared time awareness** that’s always visible and never bossy.
 
+Minute Minder leans into that minimalism:
 
-**Fits existing rituals**
+* The **timer in Google** Meet is easy to glance at.
+* Gentle cues (“**5 minutes left**”) are enough to steer a group.
+* No noise, no shame, no theatrics-just steady momentum.
 
-Standups, interviews, sprint reviews, workshops, customer calls.
+---
 
-# Quick start (30 seconds)
+## Use cases where this shines
 
-1. Install the Chrome extension.
+* **Daily standups** - 30 minutes stays 30; blockers and owners are explicit.
+* **1:1s & interviews** - you protect the conversation *and* the clock.
+* **Sprint reviews & demos** - topics don’t balloon; decisions don’t get squeezed.
+* **Workshops & planning** - a calm **agenda timer** keeps energy high without rushing.
+* **Customer calls** - you land the meeting with clear next steps (and on schedule).
 
-2. Join a Google Meet and click the Minute Minder icon.
+---
 
-3. Pick a preset or set a custom time — the shared meeting timer appears instantly.
+## “Does Google Meet have any time limit?” (and why that’s the wrong question)
 
-# Where it shines (use cases)
+Googling *“Google Meet time limitation”* won’t fix a habit. Whether your plan has limits or not, the benefit you want is the same: **finish on time**. A shared **Google Meet timer** solves the habit by making time **visible** and **social**-so the whole room moves together.
 
- - Daily standup (30:00): track pace; end with next steps.
+---
 
- - 1:1 / Interview (45:00): protect time without pressure.
+## Safety & trust (why teams accept this quickly)
 
- - Sprint review (60:00): time-box demos and Q&A.
+People only adopt tools they trust. Minute Minder is **privacy-first** by design:
 
- - Workshop (45–90): keep energy high; avoid drift.
+* **No recordings** of audio or video.
+* **No transcripts**; no reading chat or meeting content.
+* **No browsing history** or other-tabs access.
+* **No screen capture, keystrokes, clipboard, or geolocation.**
+* Minimal host permission for `meet.google.com` to display the overlay.
+* Preferences (like cadence and presets) live **locally** in your browser.
 
- - Customer call (30–45): close with commitments, not chaos.
+Future metrics (e.g., “time saved”) will be **opt-in** and aggregated, if offered at all. The goal is trust through minimal access-not surveillance.
 
-# Advantages over alternatives
+---
 
-Vs. generic timers / new-tab timers
+## A tiny change that compounds
 
- - Lives inside Meet (no tab-switching).
+Swapping ad-hoc clocks for a shared **meeting timer** seems small. But across a week of standups, reviews, interviews, and customer calls, it’s the difference between running slightly late and running **reliably**-between “we ran out of time” and “we decided.”
 
- - Shared countdown for the whole call.
+If you want 30-minute meetings to finish in 30-with clean endings and calmer days-try a **Google Meet timer** that the whole team can see and accept.
 
- - Milestones + soft overtime (not just a buzzer).
+---
 
-Vs. heavy meeting suites
+### Try Minute Minder on your next 30-minute sync
 
- - No new platform or login; Chrome extension only.
+Give it one meeting and see if the tone and pacing change the outcome.
+**Learn more / Install:** [https://minuteminder.io/](https://minuteminder.io)
 
- - Focused on one job: keep meetings on time.
+<!--
+Keywords (woven naturally for discoverability):
+meeting timer, Google Meet timer, meeting reminder, Chrome extension, agenda timer,
+“5 minutes left”, countdown timer for Google Meet, timer google, timer extension, timer in google,
+chrome timer extension, chrome plugin timer, countdown timer on google,
+does Google Meet have any time limit, Google Meet time limitation, remote work, productivity, time management, meeting analytics, meeting tool, minute manager
+-->
 
- - Lightweight, fast, and easy to adopt.
-
-Vs. manual timekeeping
-
- - Visible to all; consistent meeting reminders (“5 minutes left”).
-
- - Agenda timer presets match real meeting lengths.
-
-# Safety & Privacy (what it does — and doesn’t do)
-
-Does:
-
- - Render a lightweight overlay in meet.google.com.
-
- - Store presets & cadence locally in your browser.
-
-Does not:
-
- - Record audio/video or create transcripts.
-
- - Read chat, captions, or meeting content.
-
- - Read browsing history or other tabs.
-
- - Capture screen, keystrokes, clipboard, or geolocation.
-
- - Use ad pixels, fingerprinting, or trackers.
-
-Permissions:
-
- - Host permission for https://meet.google.com/* (to display the timer).
-
- - Optional local storage for your preferences.
-
-If future analytics are added, they will be opt-in, aggregated, and clearly documented.
-
-# FAQ (quick)
-
-**Does Google Meet have any time limit?**
-
-
-Policies vary by account, but Minute Minder helps you see and respect your time box with a shared countdown timer.
-
-
-
-
-**Can participants see the timer in Google Meet?**
-
-Yes — shared visibility is the point.
-
-
-
-
-**Can I change the cadence or messages (e.g., “5 minutes left”)?**
-
-Yes — tune milestone times and copy to your team’s rituals.
-
-
-
-
-**Does it track location or browser history?**
-
-No. No geolocation, no history/other-tabs access — only minimal permission for Meet.
-
-
-
-
-
-**Will it work outside Google Meet?**
-
-Today: Google Meet. (Exploring Zoom / Microsoft Teams.)
-
-
-
-
-**Try Minute Minder on your next 30-minute Google Meet and feel the difference.**
-**Learn more / Install: https://minuteminder.io/**
